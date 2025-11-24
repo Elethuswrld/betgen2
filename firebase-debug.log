@@ -1440,3 +1440,505 @@
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [debug] [2025-11-24T07:28:55.588Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
 [debug] [2025-11-24T07:28:55.588Z] > authorizing via signed-in user (elethuelza03@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-11-24T17:01:30.045Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-24T17:01:30.046Z] > authorizing via signed-in user (elethuelza03@gmail.com)
+[debug] [2025-11-24T17:01:30.056Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.056Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.057Z] > refreshing access token with scopes: []
+[debug] [2025-11-24T17:01:30.061Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-24T17:01:30.061Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.120Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.121Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.121Z] > refreshing access token with scopes: []
+[debug] [2025-11-24T17:01:30.122Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-24T17:01:30.122Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.125Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.126Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.126Z] > refreshing access token with scopes: []
+[debug] [2025-11-24T17:01:30.126Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-24T17:01:30.127Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.130Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.130Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.130Z] > refreshing access token with scopes: []
+[debug] [2025-11-24T17:01:30.130Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-24T17:01:30.130Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.133Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.133Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.133Z] > refreshing access token with scopes: []
+[debug] [2025-11-24T17:01:30.133Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-24T17:01:30.133Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.136Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.136Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.136Z] > refreshing access token with scopes: []
+[debug] [2025-11-24T17:01:30.136Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-24T17:01:30.136Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.139Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.139Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.139Z] > refreshing access token with scopes: []
+[debug] [2025-11-24T17:01:30.139Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-24T17:01:30.139Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.153Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.153Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.153Z] > refreshing access token with scopes: []
+[debug] [2025-11-24T17:01:30.154Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-24T17:01:30.154Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.157Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.157Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.157Z] > refreshing access token with scopes: []
+[debug] [2025-11-24T17:01:30.158Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-24T17:01:30.158Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-11-24T17:01:30.171Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-24T17:01:30.171Z] > authorizing via signed-in user (elethuelza03@gmail.com)
+[debug] [2025-11-24T17:01:30.172Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.172Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.172Z] > refreshing access token with scopes: []
+[debug] [2025-11-24T17:01:30.172Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-24T17:01:30.173Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.175Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.175Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.175Z] > refreshing access token with scopes: []
+[debug] [2025-11-24T17:01:30.175Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-24T17:01:30.176Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.178Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.178Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.178Z] > refreshing access token with scopes: []
+[debug] [2025-11-24T17:01:30.178Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-24T17:01:30.178Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.181Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.181Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.181Z] > refreshing access token with scopes: []
+[debug] [2025-11-24T17:01:30.181Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-24T17:01:30.182Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.184Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.184Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.184Z] > refreshing access token with scopes: []
+[debug] [2025-11-24T17:01:30.185Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-24T17:01:30.185Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.187Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.187Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.187Z] > refreshing access token with scopes: []
+[debug] [2025-11-24T17:01:30.187Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-24T17:01:30.187Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.189Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.189Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.190Z] > refreshing access token with scopes: []
+[debug] [2025-11-24T17:01:30.190Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-24T17:01:30.190Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.195Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.196Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.196Z] > refreshing access token with scopes: []
+[debug] [2025-11-24T17:01:30.196Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-24T17:01:30.196Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.199Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.199Z] Checked if tokens are valid: false, expires at: 1763972933302
+[debug] [2025-11-24T17:01:30.200Z] > refreshing access token with scopes: []
+[debug] [2025-11-24T17:01:30.200Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-24T17:01:30.200Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.390Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-24T17:01:30.390Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.412Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-11-24T17:01:30.412Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:01:30.419Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-24T17:01:30.419Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.431Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-11-24T17:01:30.431Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:01:30.433Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-24T17:01:30.433Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.444Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/identitytoolkit.googleapis.com [none]
+[debug] [2025-11-24T17:01:30.444Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/identitytoolkit.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:01:30.501Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-24T17:01:30.501Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.521Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseio.com [none]
+[debug] [2025-11-24T17:01:30.521Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseio.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:01:30.525Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-24T17:01:30.525Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.538Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-11-24T17:01:30.538Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:01:30.547Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-24T17:01:30.548Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.564Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/fcm.googleapis.com [none]
+[debug] [2025-11-24T17:01:30.564Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/fcm.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:01:30.585Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-24T17:01:30.585Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.598Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/fcm.googleapis.com [none]
+[debug] [2025-11-24T17:01:30.599Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/fcm.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:01:30.625Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-24T17:01:30.625Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.639Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/storage.googleapis.com [none]
+[debug] [2025-11-24T17:01:30.639Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/storage.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:01:30.653Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-24T17:01:30.653Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.664Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/storage.googleapis.com [none]
+[debug] [2025-11-24T17:01:30.664Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/storage.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:01:30.666Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-24T17:01:30.666Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.677Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseremoteconfig.googleapis.com [none]
+[debug] [2025-11-24T17:01:30.677Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseremoteconfig.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:01:30.700Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-24T17:01:30.700Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.720Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firestore.googleapis.com [none]
+[debug] [2025-11-24T17:01:30.721Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firestore.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:01:30.731Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-24T17:01:30.731Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.751Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firestore.googleapis.com [none]
+[debug] [2025-11-24T17:01:30.751Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firestore.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:01:30.756Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-24T17:01:30.756Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.767Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-11-24T17:01:30.767Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:01:30.797Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-24T17:01:30.798Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.813Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-11-24T17:01:30.813Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:01:30.816Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-24T17:01:30.817Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.828Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-11-24T17:01:30.828Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:01:30.856Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-24T17:01:30.856Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.874Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/identitytoolkit.googleapis.com [none]
+[debug] [2025-11-24T17:01:30.874Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/identitytoolkit.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:01:30.876Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-24T17:01:30.876Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.887Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseio.com [none]
+[debug] [2025-11-24T17:01:30.888Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseio.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:01:30.903Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-24T17:01:30.906Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-24T17:01:30.921Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseremoteconfig.googleapis.com [none]
+[debug] [2025-11-24T17:01:30.921Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseremoteconfig.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:01:31.470Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/identitytoolkit.googleapis.com 403
+[debug] [2025-11-24T17:01:31.470Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/identitytoolkit.googleapis.com [omitted]
+[debug] [2025-11-24T17:01:31.479Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-11-24T17:01:31.479Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-11-24T17:01:31.488Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-11-24T17:01:31.489Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-11-24T17:01:31.567Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-11-24T17:01:31.567Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-11-24T17:01:31.580Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/fcm.googleapis.com 403
+[debug] [2025-11-24T17:01:31.581Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/fcm.googleapis.com [omitted]
+[debug] [2025-11-24T17:01:31.588Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseio.com 403
+[debug] [2025-11-24T17:01:31.589Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseio.com [omitted]
+[debug] [2025-11-24T17:01:31.664Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseremoteconfig.googleapis.com 403
+[debug] [2025-11-24T17:01:31.664Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseremoteconfig.googleapis.com [omitted]
+[debug] [2025-11-24T17:01:31.679Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/fcm.googleapis.com 403
+[debug] [2025-11-24T17:01:31.679Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/fcm.googleapis.com [omitted]
+[debug] [2025-11-24T17:01:31.765Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/storage.googleapis.com 403
+[debug] [2025-11-24T17:01:31.765Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/storage.googleapis.com [omitted]
+[debug] [2025-11-24T17:01:31.805Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/cloudfunctions.googleapis.com 403
+[debug] [2025-11-24T17:01:31.806Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-11-24T17:01:31.823Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/storage.googleapis.com 403
+[debug] [2025-11-24T17:01:31.824Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/storage.googleapis.com [omitted]
+[debug] [2025-11-24T17:01:31.830Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firestore.googleapis.com 403
+[debug] [2025-11-24T17:01:31.830Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firestore.googleapis.com [omitted]
+[debug] [2025-11-24T17:01:31.834Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseremoteconfig.googleapis.com 403
+[debug] [2025-11-24T17:01:31.834Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseremoteconfig.googleapis.com [omitted]
+[debug] [2025-11-24T17:01:31.841Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firestore.googleapis.com 403
+[debug] [2025-11-24T17:01:31.841Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firestore.googleapis.com [omitted]
+[debug] [2025-11-24T17:01:31.845Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseio.com 403
+[debug] [2025-11-24T17:01:31.845Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseio.com [omitted]
+[debug] [2025-11-24T17:01:31.881Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-11-24T17:01:31.881Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-11-24T17:01:31.890Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/identitytoolkit.googleapis.com 403
+[debug] [2025-11-24T17:01:31.890Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/identitytoolkit.googleapis.com [omitted]
+[debug] [2025-11-24T17:01:31.897Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/cloudfunctions.googleapis.com 403
+[debug] [2025-11-24T17:01:31.898Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/cloudfunctions.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-11-24T17:01:31.925Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-24T17:01:31.925Z] > authorizing via signed-in user (elethuelza03@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-11-24T17:01:31.939Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-24T17:01:31.942Z] > authorizing via signed-in user (elethuelza03@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-11-24T17:01:31.997Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-24T17:01:31.997Z] > authorizing via signed-in user (elethuelza03@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-11-24T17:01:32.002Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-24T17:01:32.002Z] > authorizing via signed-in user (elethuelza03@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-11-24T17:01:32.008Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-24T17:01:32.008Z] > authorizing via signed-in user (elethuelza03@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-11-24T17:01:32.012Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-24T17:01:32.012Z] > authorizing via signed-in user (elethuelza03@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-11-24T17:22:41.349Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-24T17:22:41.350Z] > authorizing via signed-in user (elethuelza03@gmail.com)
+[debug] [2025-11-24T17:22:41.360Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.361Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.363Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.363Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.364Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.364Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.364Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.365Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.365Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.365Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.366Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.366Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.366Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.367Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.379Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.380Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.380Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.380Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.380Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-24T17:22:41.381Z] > authorizing via signed-in user (elethuelza03@gmail.com)
+[debug] [2025-11-24T17:22:41.383Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firestore.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.383Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firestore.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.445Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/storage.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.446Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/storage.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.448Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.448Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.451Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/identitytoolkit.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.451Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/identitytoolkit.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.453Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/fcm.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.453Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/fcm.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.455Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.456Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.458Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseremoteconfig.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.458Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseremoteconfig.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.460Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.460Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.461Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseio.com [none]
+[debug] [2025-11-24T17:22:41.462Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseio.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.465Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.465Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.465Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.465Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.466Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.466Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.466Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.466Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.467Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.467Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.467Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.467Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.467Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.467Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.471Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.472Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.472Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.472Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.472Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firestore.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.473Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firestore.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.476Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/storage.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.476Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/storage.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.480Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.480Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.483Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/identitytoolkit.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.483Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/identitytoolkit.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.485Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/fcm.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.486Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/fcm.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.488Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.488Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.490Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseremoteconfig.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.491Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseremoteconfig.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.493Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.493Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.495Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseio.com [none]
+[debug] [2025-11-24T17:22:41.495Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseio.com x-goog-quota-user=projects/betgen-app
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-11-24T17:22:41.903Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-24T17:22:41.905Z] > authorizing via signed-in user (elethuelza03@gmail.com)
+[debug] [2025-11-24T17:22:41.910Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.910Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.911Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.918Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.919Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.919Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.919Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.919Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.923Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.923Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.923Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.923Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.924Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.925Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.932Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.932Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.932Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.934Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.934Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firestore.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.934Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firestore.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.945Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/storage.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.946Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/storage.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.949Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.952Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.958Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/identitytoolkit.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.958Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/identitytoolkit.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.967Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/fcm.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.967Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/fcm.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.970Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.970Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.972Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseremoteconfig.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.972Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseremoteconfig.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.974Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.974Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.976Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseio.com [none]
+[debug] [2025-11-24T17:22:41.976Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseio.com x-goog-quota-user=projects/betgen-app
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-11-24T17:22:41.981Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-24T17:22:41.981Z] > authorizing via signed-in user (elethuelza03@gmail.com)
+[debug] [2025-11-24T17:22:41.982Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.982Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.982Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.983Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.983Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.983Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.983Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.983Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.984Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.984Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.984Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.984Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.984Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.984Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.989Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.989Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.990Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.990Z] Checked if tokens are valid: true, expires at: 1764007289906
+[debug] [2025-11-24T17:22:41.990Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firestore.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.990Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firestore.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.992Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/storage.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.992Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/storage.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.995Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.995Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:41.997Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/identitytoolkit.googleapis.com [none]
+[debug] [2025-11-24T17:22:41.997Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/identitytoolkit.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:42.000Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/fcm.googleapis.com [none]
+[debug] [2025-11-24T17:22:42.000Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/fcm.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:42.001Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-11-24T17:22:42.001Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:42.003Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseremoteconfig.googleapis.com [none]
+[debug] [2025-11-24T17:22:42.003Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseremoteconfig.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:42.004Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-11-24T17:22:42.004Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:42.006Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseio.com [none]
+[debug] [2025-11-24T17:22:42.006Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseio.com x-goog-quota-user=projects/betgen-app
+[debug] [2025-11-24T17:22:42.490Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firestore.googleapis.com 403
+[debug] [2025-11-24T17:22:42.491Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firestore.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:42.509Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firestore.googleapis.com 403
+[debug] [2025-11-24T17:22:42.509Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firestore.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:42.517Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/identitytoolkit.googleapis.com 403
+[debug] [2025-11-24T17:22:42.517Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/identitytoolkit.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:42.517Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseio.com 403
+[debug] [2025-11-24T17:22:42.518Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseio.com [omitted]
+[debug] [2025-11-24T17:22:42.518Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/storage.googleapis.com 403
+[debug] [2025-11-24T17:22:42.518Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/storage.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:42.522Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/identitytoolkit.googleapis.com 403
+[debug] [2025-11-24T17:22:42.522Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/identitytoolkit.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:42.534Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-11-24T17:22:42.534Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:42.535Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-11-24T17:22:42.535Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:42.538Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-11-24T17:22:42.539Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:42.539Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/fcm.googleapis.com 403
+[debug] [2025-11-24T17:22:42.539Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/fcm.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:42.543Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/cloudfunctions.googleapis.com 403
+[debug] [2025-11-24T17:22:42.543Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:42.544Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseremoteconfig.googleapis.com 403
+[debug] [2025-11-24T17:22:42.545Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseremoteconfig.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-11-24T17:22:42.557Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-24T17:22:42.557Z] > authorizing via signed-in user (elethuelza03@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-11-24T17:22:42.562Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-24T17:22:42.562Z] > authorizing via signed-in user (elethuelza03@gmail.com)
+[debug] [2025-11-24T17:22:42.580Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/storage.googleapis.com 403
+[debug] [2025-11-24T17:22:42.580Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/storage.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:42.582Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseio.com 403
+[debug] [2025-11-24T17:22:42.583Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseio.com [omitted]
+[debug] [2025-11-24T17:22:42.584Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/cloudfunctions.googleapis.com 403
+[debug] [2025-11-24T17:22:42.584Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:42.584Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseremoteconfig.googleapis.com 403
+[debug] [2025-11-24T17:22:42.585Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseremoteconfig.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:42.585Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/fcm.googleapis.com 403
+[debug] [2025-11-24T17:22:42.585Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/fcm.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:42.590Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-11-24T17:22:42.590Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseapphosting.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-11-24T17:22:42.638Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-24T17:22:42.638Z] > authorizing via signed-in user (elethuelza03@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-11-24T17:22:42.651Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-24T17:22:42.653Z] > authorizing via signed-in user (elethuelza03@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-11-24T17:22:42.668Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-24T17:22:42.668Z] > authorizing via signed-in user (elethuelza03@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-11-24T17:22:42.673Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-24T17:22:42.673Z] > authorizing via signed-in user (elethuelza03@gmail.com)
+[debug] [2025-11-24T17:22:42.867Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/storage.googleapis.com 403
+[debug] [2025-11-24T17:22:42.868Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/storage.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:42.877Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firestore.googleapis.com 403
+[debug] [2025-11-24T17:22:42.877Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firestore.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:42.973Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-11-24T17:22:42.973Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:42.977Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseio.com 403
+[debug] [2025-11-24T17:22:42.978Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseio.com [omitted]
+[debug] [2025-11-24T17:22:42.978Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/cloudfunctions.googleapis.com 403
+[debug] [2025-11-24T17:22:42.983Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:42.983Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/identitytoolkit.googleapis.com 403
+[debug] [2025-11-24T17:22:42.983Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/identitytoolkit.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:42.990Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseio.com 403
+[debug] [2025-11-24T17:22:42.991Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseio.com [omitted]
+[debug] [2025-11-24T17:22:42.994Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-11-24T17:22:42.994Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:42.996Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-11-24T17:22:42.996Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:42.999Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/identitytoolkit.googleapis.com 403
+[debug] [2025-11-24T17:22:42.999Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/identitytoolkit.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:43.000Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/fcm.googleapis.com 403
+[debug] [2025-11-24T17:22:43.000Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/fcm.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:43.066Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/fcm.googleapis.com 403
+[debug] [2025-11-24T17:22:43.067Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/fcm.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:43.094Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseremoteconfig.googleapis.com 403
+[debug] [2025-11-24T17:22:43.095Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseremoteconfig.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:43.102Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firestore.googleapis.com 403
+[debug] [2025-11-24T17:22:43.103Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firestore.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:43.110Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/cloudfunctions.googleapis.com 403
+[debug] [2025-11-24T17:22:43.110Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:43.118Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseremoteconfig.googleapis.com 403
+[debug] [2025-11-24T17:22:43.118Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseremoteconfig.googleapis.com [omitted]
+[debug] [2025-11-24T17:22:43.123Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-11-24T17:22:43.123Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/firebaseapphosting.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-11-24T17:22:43.135Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-24T17:22:43.135Z] > authorizing via signed-in user (elethuelza03@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-11-24T17:22:43.138Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-24T17:22:43.138Z] > authorizing via signed-in user (elethuelza03@gmail.com)
+[debug] [2025-11-24T17:22:43.140Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/storage.googleapis.com 403
+[debug] [2025-11-24T17:22:43.140Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/betgen-app/services/storage.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-11-24T17:22:43.153Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-24T17:22:43.158Z] > authorizing via signed-in user (elethuelza03@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-11-24T17:22:43.160Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-24T17:22:43.160Z] > authorizing via signed-in user (elethuelza03@gmail.com)
