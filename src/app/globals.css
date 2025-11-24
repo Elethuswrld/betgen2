@@ -3,18 +3,26 @@
 @tailwind utilities;
 
 :root {
-  --bg: #0a0f14;
-  --card: #10171f;
-  --neon: #00e5ff;
-  --text: #e2e8f0;
+  --bg: #ffffff;
+  --text: #000000;
+  --card: #f5f5f5;
 }
 
-body {
+.dark {
+  --bg: #0a0a0a;
+  --text: #ffffff;
+  --card: #111111;
+}
+
+html, body {
   background: var(--bg);
   color: var(--text);
-  font-family: 'Inter', sans-serif;
 }
 
-.neon-glow {
-  box-shadow: 0 0 10px var(--neon), 0 0 20px var(--neon);
+.input {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  padding: 12px;
+  border-radius: 10px;
+  color: white;
 }

@@ -22,13 +22,14 @@ export default function Mindset() {
     let breathInterval;
     if (breathing) {
       const sequence = ['Inhale', 'Hold', 'Exhale', 'Hold'];
-      let currentState = 0;
-      setBreathStatus(sequence[currentState]);
+      let index = 0;
+
+      setBreathStatus(sequence[index]);
 
       breathInterval = setInterval(() => {
-        currentState = (currentState + 1) % sequence.length;
-        setBreathStatus(sequence[currentState]);
-      }, 4000); // 4 seconds for each state
+        index = (index + 1) % sequence.length;
+        setBreathStatus(sequence[index]);
+      }, 4000);
     }
 
     return () => clearInterval(breathInterval);
@@ -37,44 +38,55 @@ export default function Mindset() {
   return (
     <div className="max-w-3xl mx-auto text-center">
       <h1 className="text-4xl font-extrabold mb-8">Mindset Zone</h1>
-      
-      {/* AI Mantra Section */}
-      <div className="bg-[var(--card)] p-8 rounded-2xl border border-gray-700 mb-12 shadow-lg">
+
+      {/* Daily Mantra */}
+      <div className="bg-[var(--card)] p-8 rounded-xl border border-gray-700 mb-12">
         <h2 className="text-2xl font-bold mb-4">Your Daily Mantra</h2>
-        <p className="text-xl text-cyan-400 italic">"{randomMantra}"</p>
+        <p className="text-xl text-gray-300 italic">"{randomMantra}"</p>
       </div>
 
-      {/* Breathing Exercise Section */}
-      <div className="bg-[var(--card)] p-8 rounded-2xl border border-gray-700 shadow-lg">
+      {/* Breathing Exercise */}
+      <div className="bg-[var(--card)] p-8 rounded-xl border border-gray-700">
         <h2 className="text-2xl font-bold mb-4">Guided Breathing</h2>
-        <p className="text-gray-400 mb-6">Center yourself before a session with this 4-4-4-4 breathing technique.</p>
-        
+        <p className="text-gray-400 mb-6">Use the 4-4-4-4 technique to calm your mind before trading.</p>
+
+        {/* Minimal breathing circle */}
         <div className="flex items-center justify-center mb-6">
           {breathing && (
-            <div className="relative w-40 h-40">
-              <div className={`absolute inset-0 bg-cyan-500 rounded-full animate-pulse-${breathStatus.toLowerCase()}`}></div>
-              <div className="relative z-10 flex items-center justify-center w-full h-full text-2xl font-bold text-white">{breathStatus}</div>
+            <div className="relative w-32 h-32 border-4 border-gray-600 rounded-full flex items-center justify-center">
+              <span className="text-xl font-bold">{breathStatus}</span>
             </div>
           )}
         </div>
 
         <button
           onClick={() => setBreathing(!breathing)}
-          className={`w-full font-bold py-3 px-6 rounded-lg text-lg transition-all duration-300 transform hover:scale-105 ${breathing ? 'bg-red-600 hover:bg-red-700' : 'bg-cyan-600 hover:bg-cyan-700'}`}
+          className={`w-full font-bold py-3 px-6 rounded-lg text-lg transition-all ${
+            breathing ? 'bg-red-600 hover:bg-red-700' : 'bg-gray-700 hover:bg-gray-600'
+          }`}
         >
-          {breathing ? 'Stop Exercise' : 'Start Breathing Exercise'}
+          {breathing ? "Stop Exercise" : "Start Breathing Exercise"}
         </button>
       </div>
 
-       {/* Key Principles Section */}
+      {/* Core Principles */}
       <div className="mt-12 text-left">
-          <h2 className="text-3xl font-bold mb-6">Core Principles</h2>
-          <ul className="space-y-4">
-              <li className="bg-gray-800 p-4 rounded-lg"><strong>Bankroll Management:</strong> Never risk more than a small percentage of your total bankroll on a single bet.</li>
-              <li className="bg-gray-800 p-4 rounded-lg"><strong>Emotional Discipline:</strong> Avoid chasing losses or getting greedy after wins. Stick to your pre-defined strategy.</li>
-              <li className="bg-gray-800 p-4 rounded-lg"><strong>Know When to Stop:</strong> Set clear stop-loss and take-profit limits before you start a session.</li>
-              <li className="bg-gray-800 p-4 rounded-lg"><strong>Analyze, Don't Agonize:</strong> Use your data to find patterns and improve, not to regret past decisions.</li>
-          </ul>
+        <h2 className="text-3xl font-bold mb-6">Core Principles</h2>
+
+        <ul className="space-y-4">
+          <li className="bg-gray-800 p-4 rounded-xl">
+            <strong>Bankroll Management:</strong> Risk a small percentage per bet.
+          </li>
+          <li className="bg-gray-800 p-4 rounded-xl">
+            <strong>Emotional Discipline:</strong> Avoid chasing losses or getting greedy.
+          </li>
+          <li className="bg-gray-800 p-4 rounded-xl">
+            <strong>Know When to Stop:</strong> Set stop-loss / take-profit rules.
+          </li>
+          <li className="bg-gray-800 p-4 rounded-xl">
+            <strong>Analyze, Don’t Agonize:</strong> Use data to improve — not to regret.
+          </li>
+        </ul>
       </div>
     </div>
   );
